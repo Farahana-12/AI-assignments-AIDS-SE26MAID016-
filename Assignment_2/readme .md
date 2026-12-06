@@ -1,8 +1,8 @@
-Assignment 02 – Sleep Health Agent
+## Assignment 02 – Sleep Health Agent
 
 Project Title
 
-Sleep Health Assessment Using Lifestyle Factors
+## Sleep Health Assessment Using Lifestyle Factors
 
 Objective
 To implement a sleep health assessment system that calculates a sleep score based on sleep and lifestyle factors and classifies sleep health.
@@ -11,13 +11,13 @@ Technologies Used
 - Pandas
 - Jupyter Notebook
 
-Dataset
+## Dataset
 
 - Dataset file: Sleep_health_and_lifestyle_dataset.csv
 - Contains 374 records and 13 attributes.
 - Attributes used: Sleep Duration, Quality of Sleep, Stress Level, Physical Activity Level, and Heart Rate.
 
-Methodology
+## Methodology
 1. Load the CSV dataset using Pandas.
 2. Inspect the dataset and its attributes.
 3. Select the required sleep and lifestyle factors.
@@ -44,10 +44,10 @@ Installation
 
 pip install pandas
 
-Result
+## Result
 
 The system calculates a weighted sleep score based on different sleep and lifestyle factors and classifies sleep health into Good, Average, or Poor.
 
-Conclusion
+## Conclusion
 
 This assignment demonstrates the use of Python and Pandas to assess sleep health using lifestyle factors, calculate a weighted sleep score, and classify sleep quality.
