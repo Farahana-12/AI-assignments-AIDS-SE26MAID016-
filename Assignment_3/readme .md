@@ -3,7 +3,7 @@
 ## Overview
 This assignment contains implementations of different Artificial Intelligence search algorithms and pathfinding techniques using Python.
 
-1. Dijkstra's Algorithm for Indian Cities (Main Project)
+## 1. Dijkstra's Algorithm for Indian Cities (Main Project)
 
 Introduction
 In this , Dijkstra's algorithm is implemented to find the shortest route between two Indian cities based on the road distances provided in the dataset.
@@ -124,8 +124,9 @@ Algorithms include:
 - Recursive Best-First Search (RBFS)
 - Iterative Deepening A* (IDA*)
 - Weighted A*
-----------------------------------------------------------------
-4. Static Obstacle Navigation
+
+## ----------------------------------------------------------------
+## 4. Static Obstacle Navigation
 
 Finds a path from a starting position to a goal position in a grid containing fixed obstacles.
 
@@ -149,8 +150,8 @@ A* calculates the path using the evaluation function:
 f(n)=g(n)+h(n)
 
 The algorithm explores possible neighbouring cells and selects promising positions while avoiding obstacles.
----------------------------------------------------------
-5. Dynamic Obstacle Navigation
+## ---------------------------------------------------------
+## 5. Dynamic Obstacle Navigation
 
 Focuses on UGV (Unmanned Ground Vehicle) navigation in an environment where obstacles can move.
 
