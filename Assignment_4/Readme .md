@@ -1,13 +1,13 @@
 
--->AC-3 Algorithm – Telangana District Graph Coloring
+## AC-3 Algorithm – Telangana District Graph Coloring
 
-Project Overview
+# Project Overview
 
 This project implements the **Arc Consistency Algorithm (AC-3)** to solve the Telangana District Graph Coloring problem using Artificial Intelligence concepts.
 
 The Telangana districts are represented as variables in a Constraint Satisfaction Problem (CSP). Each district is assigned a colour while ensuring that neighbouring districts do not have the same colour.
 
-Problem Deomain
+# Problem Domain
 
 The objective is to colour all 33 districts of Telangana using three available colours:
 
@@ -17,7 +17,7 @@ The objective is to colour all 33 districts of Telangana using three available c
 
 Constraint: No two neighbouring districts should have the same colour.
 
-Algorithm Used
+# Algorithm Used
 
 1. AC-3 (Arc Consistency Algorithm)
 
@@ -42,7 +42,7 @@ Technologies Used
 - Collections (Deque)
 - visual studio code 
 
-Input Dataset
+# Input Dataset
 
 The input CSV file contains:
 
@@ -51,7 +51,7 @@ The input CSV file contains:
 
 The district adjacency relationships are defined separately in the Python code.
 
-Expected Output
+# Expected Output
 
 The program displays the assigned colour for each district.
 The final colour assignments are saved in:
