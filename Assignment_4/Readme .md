@@ -19,7 +19,7 @@ Constraint: No two neighbouring districts should have the same colour.
 
 # Algorithm Used
 
-1. AC-3 (Arc Consistency Algorithm)
+# 1. AC-3 (Arc Consistency Algorithm)
 
 AC-3 is used to reduce the possible colour domains of districts by checking constraints between neighbouring districts.
 
@@ -31,7 +31,7 @@ Steps:
 5. Add affected neighbouring pairs back to the queue.
 6. Continue until the queue becomes empty or a domain becomes empty.
 
-2. Backtracking Search
+# 2. Backtracking Search
 
 After applying AC-3, backtracking is used to find a complete valid colour assignment if one exists.
 
