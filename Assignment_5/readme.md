@@ -37,7 +37,59 @@ MCTS uses simulations to evaluate possible moves. It consists of four main stage
 
 The implementation uses the UCT formula to select promising nodes.
 
-# 2. Bayesian Networks – Weather Prediction
+### AI-Based Travel Planner
+
+# Overview :
+
+This develops an ontology-based prototype for an AI-assisted  travel planner. It represents travel-related knowledge as classes, properties, and individuals so that information about destinations, attractions, restaurants, food, transport, accommodation, tour plans, and costs can be connected.
+
+# Tools and Technologies:
+
+- Protégé: Ontology creation and editing.
+- OWL/RDF: Knowledge representation formats.
+- OntoGraf: Ontology/relationship visualization.
+- RDFLib (Python): Loading and querying the exported RDF ontology.
+
+# Sample Knowledge
+The example ontology includes: - Hyderabad as a destination. - Charminar and Golconda Fort  a historical places associated with Hyderabad. - Paradise Restaurant as a restaurant. - Biryani as food served by Paradise Restaurant. - Charminar entry fee recorded as ₹25.
+
+# How to Open
+1. Open Protégé.
+2. Choose File → Open.
+3. Select the exported .rdf ontology file.
+4. Explore the classes, object properties, data properties, and
+   individuals.
+5. Open OntoGraf to inspect the ontology visualization.
+
+### 3 Knowledge Graph
+
+This practical demonstrates how to create a small Knowledge Graph using Python and RDFLib, retrieve information using SPARQL, visualize the graph, and export it as an RDF file.
+
+# Tools and Technologies
+
+- Python: Programming language.
+- RDFLib: Python library for creating and querying RDF graphs.
+- SPARQL: Query language for RDF data.
+- NetworkX: Graph construction and layout.
+- Matplotlib: Graph visualization.
+  
+# How to Run in Google Colab
+1. Install libraries
+    !pip install rdflib networkx matplotlib
+
+2. Create the graph
+Run the RDFLib graph-creation code from the notebook. It defines a
+namespace, adds RDF types, relationships, and literal properties.
+
+3. Display triples
+Iterate through the graph to print each subject, predicate, and object.
+
+4. Query with SPARQL
+Run the SPARQL query to retrieve places connected to Hyderabad through
+hasPlace.
+
+
+# 4. Bayesian Networks – Weather Prediction
 
 ## Description
 
